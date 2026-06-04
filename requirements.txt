@@ -1,0 +1,4 @@
+anthropic>=0.105.0
+yfinance>=1.4.0
+pandas>=2.0.0
+apscheduler>=3.10.0
